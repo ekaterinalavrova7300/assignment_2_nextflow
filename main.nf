@@ -24,7 +24,7 @@ process filterGC {
 		if (startsWith(line, ">")){
 			if (!is.null(header)) {
 				gc = sum(strsplit(seq, "")[[1]] %in% c("G", "C")) /nchar(seq)
-				if (!is.na(gc) && gc > "${cutoff}") {
+				if (!is.na(gc) && gc > ${cutoff}) {
 					output = c(output, header,seq)
 				}
 			}
